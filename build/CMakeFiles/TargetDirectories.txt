@@ -1,3 +1,0 @@
-/home/dht/C++_pr/build/CMakeFiles/main.dir
-/home/dht/C++_pr/build/CMakeFiles/edit_cache.dir
-/home/dht/C++_pr/build/CMakeFiles/rebuild_cache.dir
